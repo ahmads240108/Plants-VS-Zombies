@@ -1,0 +1,75 @@
+PICTURES AND GIFS FOR PLANTS vs ZOMBIES  (Phase 2)
+====================================================
+
+PUT THEM IN THIS FOLDER:   PvZPhase2\src\pvz\images\
+Use EXACTLY these file names (small letters, same extension).
+JavaFX reads PNG, GIF, JPG and BMP only (not WEBP).
+After adding pictures: Clean and Build (Shift+F11), then Run (F6).
+
+No picture = no run: if one is missing, the game shows a message with the
+missing names and does not start (no backup drawings).
+Transparent background = PNG or GIF with real transparency
+(not a picture of the grey/white checkerboard).
+
+
+ALREADY HERE (6)
+----------------
+[x] welcome.png          first screen: tombstone menu, 800x598
+[x] signin.png           sign-in screen: tombstone with 2 slots + SIGN IN / BACK, transparent (1554x1130, shown 700 wide)
+[x] signin_background.jpg  sunset garden behind the sign-in tombstone (1100x822, fills the 800x598 window)
+[x] signup_background.jpg  garden at dusk behind the sign-up form (1100x822)
+[x] player_background.jpg  sunny garden behind the player page: scores + leaderboard (1100x822)
+[x] lawn.png             game background: house + fence + 9x5 lawn (2464x1728, shown at 1100x771)
+[x] sun.png              the sun, transparent, square (shown at 70x70)
+[x] sunflower.gif        animated Sunflower, transparent (shown about 90x110)
+[x] card_sunflower.png   Sunflower seed card, price 50 (shown at 60x74)
+
+
+STILL NEEDED (21)
+-----------------
+Plants (transparent, facing RIGHT, about 70x80 or bigger, same shape):
+[ ] peashooter.gif        animated Peashooter
+[ ] wallnut.png           Wall-nut, healthy
+[ ] wallnut_cracked1.png  Wall-nut, a bit cracked   (health under 2/3)
+[ ] wallnut_cracked2.png  Wall-nut, very cracked    (health under 1/3)
+
+Special characters (transparent; shown in a 100x125 box, empty space around them is cut in the code):
+[x] khalid.gif            Khalid with fire on his head and hands (640x360, 1.6 s loop)
+[ ] sal7a_idle.gif        Sal7a idle (arms crossed), shown when no zombie is in his row
+[ ] sal7a_shoot.gif       Sal7a ice punch (1.2 s loop), shown while a zombie is in his row
+[x] omar.gif              Omar in fire 1.5 s, then the explosion 1.5 s (360x640, 3 s, 30 frames).
+                          The game explodes at 1.5 s and removes him at 3 s: if you change
+                          the GIF timing, change EXPLODE_TIME / GONE_TIME in Omar.java
+[ ] fares.gif             Fares (throws the ball)
+[x] salma.gif             Salma, angry, steam above her head (360x640, 3 s), shown while she grows
+[x] salma_angry.gif       Salma red, fire at her feet, then the explosion from frame 13 = 1.3 s (360x640, 3 s).
+                          If you change its timing, change EXPLODE_TIME / GONE_TIME in Salma.java
+
+Zombies (transparent, facing LEFT, about 80x110 or bigger):
+[ ] zombie_walk.gif       regular zombie walking
+[ ] zombie_eat.gif        regular zombie eating
+[x] zombie_eat_on_fire.gif  regular zombie eating while on fire (441x586, 2 s), shown while it eats Khalid
+[x] zombie_burnt.gif      zombie burnt by Omar, crumbling to ash (419x577, 29 frames, 2.7 s; made from your Burnt_Zombie.webp)
+[x] lawn_mower.png        red lawn mower facing RIGHT (200x164, shown 70x58; made from your Lawn_Mower.png)
+[ ] conehead_walk.gif     traffic-cone zombie walking
+[ ] conehead_eat.gif      traffic-cone zombie eating
+
+Things that fly (transparent, flying to the RIGHT; each keeps its shape):
+[ ] pea.png               green pea, square (shown 26x26)
+[x] freeze_ball.png       Sal7a's ice fist with icy trail (172x99, fits in 56x34)
+[x] ball.png              Fares' red MIU bean bag with speed lines (160x99, fits in 52x34)
+
+Seed cards (any card shape; each is fitted into 60x74 without stretching; price on the card):
+[ ] card_peashooter.png   price 100
+[ ] card_wallnut.png      price 50
+[x] card_khalid.png       price 200 (90x136)
+[x] card_sal7a.png        price 200 (90x136, the "AHMAD" card)
+[x] card_omar.png         price 200 (90x136)
+[ ] card_fares.png        price 200
+[x] card_salma.png        price 150 (120x180)
+
+
+NOT NEEDED ANY MORE (Phase 1 names)
+-----------------------------------
+game_over.png, you_win.png, seed_bank.png, icon.png
+-> the end screen and top bar are now made with JavaFX Labels and Buttons.
